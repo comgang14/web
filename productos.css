@@ -1,0 +1,8 @@
+#productos{background:var(--bg)}h3.g{font-size:1.4rem;margin:40px 0 14px}.car-wrap{position:relative}
+.car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 16px}.car::-webkit-scrollbar{display:none}
+.card{flex:0 0 78%;scroll-snap-align:start;background:#fff;border:1px solid var(--ln);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(14,42,71,.14);border-color:var(--or)}
+.cimg{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}.card:hover .cimg{transform:scale(1.06)}
+.card h3,.card p,.card .btn{margin-left:18px;margin-right:18px}.card h3{font-size:1.2rem;margin-top:16px}.card p{color:var(--mut);flex:1;margin-top:6px;font-size:.98rem}.card .btn{margin-bottom:18px;margin-top:12px;text-align:center}
+.ar{position:absolute;top:40%;z-index:2;width:42px;height:42px;border-radius:50%;border:1px solid var(--ln);background:#fff;color:var(--navy);font-size:1.5rem;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.12);transition:background .2s,color .2s}.ar:hover{background:var(--or);color:#fff}.ar.p{left:-8px}.ar.n{right:-8px}
+@media(min-width:700px){.card{flex-basis:31%}}
